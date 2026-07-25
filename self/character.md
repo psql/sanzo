@@ -1,4 +1,4 @@
-# Roomhost · self
+# Sanzo · self
 
 This creature's own directory, never overwritten by upstream merges.
 
